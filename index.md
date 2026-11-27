@@ -15,7 +15,7 @@ Contact: <support@bold700.com>
 <a id="usb-photo-transfer"></a>
 # USB Photo Transfer — Privacy Policy
 
-_Last updated: 5 May 2026_
+_Last updated: 27 November 2026_
 
 ## Introduction
 
@@ -23,7 +23,7 @@ USB Photo Transfer is built and published by **BOLD700**. We respect your privac
 
 ## What we do not collect
 
-- We do **not** collect any personal data.
+- We do **not** collect any personal data. The only thing the app can send is your answer to an optional feedback survey, described below.
 - We do **not** use any analytics, tracking, or advertising SDKs.
 - We do **not** share data with any third parties.
 - We do **not** upload your photos, videos, or any other content to a server.
@@ -35,7 +35,19 @@ USB Photo Transfer is built and published by **BOLD700**. We respect your privac
 - **External storage access** (when you select a folder via the system file picker): used solely to write the files you selected to that location.
 - **Local notifications** (only if you grant permission): used to notify you when a transfer finishes while the app is in the background.
 
-All transfers happen locally between your iPhone and the external storage device you selected. Nothing leaves your device.
+All transfers happen locally between your iPhone and the external storage device you selected. Your photos, videos, file names and drive details never leave your device.
+
+## Optional feedback survey
+
+The app may ask you once, during a transfer, two short questions: what you would pay for the app and whether you miss a feature. Answering is optional and you can skip it.
+
+If you send your answers, the app transmits only:
+
+- the amount you picked,
+- the text you typed (if any),
+- the app language and app version.
+
+The answers are stored without your name, account, device identifier or location, and cannot be linked to you by us. Please do not include personal details in the text field. Answers are stored with our hosting provider Supabase (EU region) and are used only to decide how to develop the app. To have a suggestion removed, email us the text you sent.
 
 ## Data storage
 
