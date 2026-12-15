@@ -104,7 +104,7 @@ You are cancelled is built and published by **BOLD700**. The app helps you write
 
 To show GIFs, the app requests them from GIPHY (giphy.com). The app sends GIPHY only a fixed search term and the app's own API key, never the message you write. When you choose a GIF, the app downloads it from GIPHY to a temporary folder on your device so you can share it.
 
-As with any internet request, GIPHY receives technical data such as your IP address when the GIFs are loaded. GIPHY handles that data under its own privacy policy: <https://support.giphy.com/hc/en-us/articles/360032872931-GIPHY-Privacy-Policy>.
+As with any internet request, GIPHY receives technical data such as your IP address when the GIFs are loaded. GIPHY handles that data under its own privacy policy: <https://giphy.com/privacy>.
 
 ## Sharing
 
