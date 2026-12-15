@@ -7,6 +7,8 @@ title: BOLD700 Privacy Policy
 This page covers the privacy policies for apps published by **BOLD700**, including:
 
 - [USB Photo Transfer](#usb-photo-transfer)
+- [You are cancelled](#you-are-cancelled)
+- [Van As Personal Training Logs](https://lift-log-phi.vercel.app/privacy) (separate page, in Dutch)
 
 Contact: <support@bold700.com>
 
@@ -79,3 +81,52 @@ Website: <https://bold700.com>
 ## Consent
 
 By using USB Photo Transfer you agree to this privacy policy.
+
+---
+
+<a id="you-are-cancelled"></a>
+# You are cancelled — Privacy Policy
+
+_Last updated: 15 December 2026_
+
+## Introduction
+
+You are cancelled is built and published by **BOLD700**. The app helps you write a cancellation message, pick a GIF and share it. It is designed to keep what you write on your device.
+
+## What we do not collect
+
+- We do **not** collect any personal data.
+- We do **not** use any analytics, tracking, or advertising SDKs.
+- We do **not** require an account.
+- We do **not** receive or store the messages you write.
+
+## GIFs from GIPHY
+
+To show GIFs, the app requests them from GIPHY (giphy.com). The app sends GIPHY only a fixed search term and the app's own API key, never the message you write. When you choose a GIF, the app downloads it from GIPHY to a temporary folder on your device so you can share it.
+
+As with any internet request, GIPHY receives technical data such as your IP address when the GIFs are loaded. GIPHY handles that data under its own privacy policy: <https://support.giphy.com/hc/en-us/articles/360032872931-GIPHY-Privacy-Policy>.
+
+## Sharing
+
+When you share a message, the app opens the standard iOS share sheet. You choose where the message and GIF go, for example Messages or WhatsApp. From then on, that app's privacy policy applies. BOLD700 does not receive a copy.
+
+## Data storage
+
+The app does not store your messages. Downloaded GIFs are kept in a temporary folder on your device, which iOS clears automatically.
+
+## Your rights
+
+You can delete the app at any time, which removes everything it stored on your device.
+
+## Children
+
+The app is not directed to children under 13. We do not knowingly collect any personal data because we do not collect personal data at all.
+
+## Changes to this policy
+
+We may update this privacy policy. Any changes will be published on this page with an updated "Last updated" date.
+
+## Contact
+
+Email: <support@bold700.com>
+Website: <https://bold700.com>
